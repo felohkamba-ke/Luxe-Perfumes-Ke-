@@ -8,38 +8,25 @@
 <style>
 body {
     margin: 0;
-    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-family: Arial, sans-serif;
     background: #000;
     color: #fff;
-    overflow-x: hidden;
 }
 
-/* HERO VIDEO */
+/* HERO */
 .hero {
-    position: relative;
-    height: 100vh;
-    overflow: hidden;
-}
-
-.hero video {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0.4;
-}
-
-.hero-content {
-    position: relative;
-    z-index: 2;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    top: 50%;
-    transform: translateY(-50%);
+    padding: 20px;
 }
 
 .hero h1 {
-    font-size: 42px;
-    letter-spacing: 4px;
+    font-size: 38px;
+    letter-spacing: 3px;
 }
 
 .hero p {
@@ -48,78 +35,48 @@ body {
 }
 
 .button {
-    margin-top: 25px;
-    padding: 12px 30px;
+    margin-top: 20px;
+    padding: 12px 28px;
     border: 1px solid gold;
     color: gold;
     text-decoration: none;
-    transition: 0.3s;
-}
-
-.button:hover {
-    background: gold;
-    color: black;
 }
 
 /* SECTION */
 .section {
-    padding: 100px 20px;
-    max-width: 1100px;
+    padding: 60px 20px;
+    max-width: 1000px;
     margin: auto;
     text-align: center;
 }
 
 h2 {
-    letter-spacing: 3px;
-    margin-bottom: 50px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
 }
 
 /* PRODUCTS */
 .products {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 40px;
+    gap: 30px;
 }
 
 .card img {
     width: 100%;
-    height: 300px;
+    height: 250px;
     object-fit: cover;
-}
-
-.card h3 {
-    margin-top: 15px;
 }
 
 .price {
     color: gold;
 }
 
-/* REVIEW */
-.review {
-    font-style: italic;
-    color: #bbb;
-    margin: 20px 0;
-}
-
-/* FLOAT BUTTON */
-.whatsapp {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #25D366;
-    color: white;
-    padding: 15px;
-    border-radius: 50%;
-    text-decoration: none;
-    font-size: 20px;
-}
-
 /* FOOTER */
 .footer {
     text-align: center;
-    padding: 40px;
-    color: #666;
+    padding: 30px;
+    color: #777;
 }
 </style>
 </head>
@@ -128,20 +85,15 @@ h2 {
 
 <!-- HERO -->
 <div class="hero">
+    <h1>LUXE PERFUMES</h1>
+    <p>Smell expensive. Stay remembered.</p>
+    <p>Premium fragrances for everyday confidence.</p>
 
-    <video autoplay muted loop>
-        <source src="https://cdn.coverr.co/videos/coverr-woman-applying-perfume-5177/1080p.mp4" type="video/mp4">
-    </video>
+    <a class="button" href="https://wa.me/254116397471?text=Hi%20I%20want%20to%20order%20a%20perfume">
+        Order Now
+    </a>
 
-    <div class="hero-content">
-        <h1>LUXE PERFUMES KE</h1>
-        <p>Elegance in every scent</p>
-
-        <a class="button" href="https://wa.me/254116397471?text=Hi%20I%20want%20to%20order">
-            Order Now
-        </a>
-    </div>
-
+    <p style="color:red;">⚠️ Fast selling — limited stock available</p>
 </div>
 
 <!-- PRODUCTS -->
@@ -150,52 +102,62 @@ h2 {
 
     <div class="products">
 
-        <div class="card">
+        <div>
             <img src="https://images.unsplash.com/photo-1585386959984-a4155224f7bb">
             <h3>Mini Perfume Set</h3>
-            <p>4 curated luxury scents</p>
+            <p>4 premium scents in one set</p>
+            <p>Perfect for gifting or daily use 🎁</p>
             <p class="price">KSh 1500</p>
+            <p style="color:red;">Limited stock</p>
+            <a class="button" href="https://wa.me/254116397471?text=Hi%20I%20want%20Mini%20Perfume%20Set">Order</a>
         </div>
 
-        <div class="card">
+        <div>
             <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de">
             <h3>Inspired Perfumes</h3>
-            <p>Designer-inspired elegance</p>
+            <p>Inspired by top designer brands</p>
+            <p>Long-lasting & affordable</p>
             <p class="price">From KSh 2500</p>
+            <p style="color:red;">Hot selling 🔥</p>
+            <a class="button" href="https://wa.me/254116397471?text=Hi%20I%20want%20Inspired%20Perfume">Order</a>
         </div>
 
-        <div class="card">
+        <div>
             <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
             <h3>Original Perfumes</h3>
-            <p>From KSh 8000 (Available on request)</p>
+            <p>Authentic designer fragrances</p>
+            <p>Available on request</p>
+            <p class="price">From 8000 (Ask for price)</p>
+            <a class="button" href="https://wa.me/254116397471?text=Hi%20I%20want%20Original%20Perfume">Order</a>
         </div>
 
     </div>
 </div>
 
-<!-- EXPERIENCE -->
+<!-- WHY -->
 <div class="section">
-    <h2>THE EXPERIENCE</h2>
-    <p>Crafted for those who appreciate elegance, confidence, and lasting impressions.</p>
+    <h2>WHY CHOOSE US</h2>
+    <p>✔️ Long-lasting fragrances</p>
+    <p>✔️ Affordable luxury</p>
+    <p>✔️ Fast delivery 🚚</p>
+    <p>✔️ Payment before delivery</p>
 </div>
 
-<!-- REVIEWS -->
+<!-- TRUST -->
 <div class="section">
-    <h2>REVIEWS</h2>
-    <p class="review">“Smells expensive. Lasts all day.”</p>
-    <p class="review">“Clean packaging. Fast delivery.”</p>
-    <p class="review">“Definitely buying again.”</p>
+    <h2>WHAT CUSTOMERS SAY</h2>
+    <p>“Smells amazing and lasts all day.”</p>
+    <p>“Affordable but feels expensive.”</p>
+    <p>“Fast delivery and great service.”</p>
 </div>
 
 <!-- CONTACT -->
 <div class="section">
     <h2>CONTACT</h2>
-    <p>Voi, Kenya</p>
-    <p>WhatsApp: 0116397471</p>
+    <p>Luxe Perfumes KE</p>
+    <p>📍 Voi, Kenya</p>
+    <p>📱 0116397471</p>
 </div>
-
-<!-- FLOAT -->
-<a class="whatsapp" href="https://wa.me/254116397471">💬</a>
 
 <!-- FOOTER -->
 <div class="footer">
@@ -203,4 +165,4 @@ h2 {
 </div>
 
 </body>
-</html>
+    </html>
